@@ -7,7 +7,7 @@ Les services prévus sont:
 * Samba : * centralisation et partage des fichiers entre les services de l'entreprise.
 * SSH : * administration distante du serveur.
 * OpenLDAP : * centralisation de la gestion des comptes utilisateurs
-  * Zabbix : * surveillance de l'état et des ressources du serveur.
+* Zabbix : * surveillance de l'état et des ressources du serveur.
 
 ## 3. Décisions techniques
 
