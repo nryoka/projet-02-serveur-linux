@@ -4,10 +4,10 @@ L'Objectif est de centraliser le stockage des fichiers, de contrôler les accès
 ## 2. Architecture retenue
 L'infrastructure repose sur un serveur Debian virtualisé, administré à distance depuis un poste Windows.
 Les services prévus sont: 
-**Samba :** centralisation et partage des fichiers entre les services de l'entreprise.
-**SSH :** administration distante du serveur.
-**OpenLDAP :** centralisation de la gestion des comptes utilisateurs
-**Zabbix :** surveillance de l'état et des ressources du serveur.
+-**Samba :** centralisation et partage des fichiers entre les services de l'entreprise.
+-**SSH :** administration distante du serveur.
+-**OpenLDAP :** centralisation de la gestion des comptes utilisateurs
+-**Zabbix :** surveillance de l'état et des ressources du serveur.
 
 ## 3. Décisions techniques
 
