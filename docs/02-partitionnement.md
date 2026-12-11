@@ -5,4 +5,5 @@ Organiser le disque du serveur Debian afin de séparer le système d'exploitatio
 Le serveur dispose d'un disque virtuel de 30Go créé avec VirtualBox.
 
 Partitionnement réalisé est le suivant:
+![Capture du partitionnement](../screenshots/partitionnement.png)
 
