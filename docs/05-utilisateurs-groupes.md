@@ -83,7 +83,7 @@ ls -ld /home/dir01 /home/compta01 /home/info01
 ```
 
 Les trois répertoires appartiennent à leurs utilisateurs respectifs et affichent les permissions `drwx------` (700).
-
+[Voir la capture des permissions](../screenshots/permissions-repertoires-personnels.png)
 Cela signifie que seul le propriétaire dispose des droits de lecture, d'écriture et de traversée du répertoire.
 
 ## 7. Résultat obtenu
