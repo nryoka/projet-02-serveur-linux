@@ -62,6 +62,7 @@ groups info01
 ```
 
 Résultat : les trois comptes existent et appartiennent aux groupes prévus.
+[Voir la capture des vérifications](../screenshots/verification-utilisateurs-groupes.png)
 
 Les connexions avec chaque compte ont également été testées.
 
