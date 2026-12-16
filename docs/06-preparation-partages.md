@@ -12,7 +12,7 @@ L'accès aux dossiers est géré par groupes Linux afin d'éviter l'attribution 
 
 ## 2. Création de l'arborescence
 
-Répertoire principal : `/srv/partages`
+Le répertoire principal est `/srv/partages`.
 
 ```text
 /srv/partages/
@@ -30,13 +30,15 @@ mkdir /srv/partages/comptabilite
 mkdir /srv/partages/informatique
 ```
 
-**Capture de l'arborescence :**
+**Capture de l'arborescence et des permissions :**
 
-[Voir la capture de l'arborescence](../screenshots/arborescence-partages.png)
+[Voir la capture de l'arborescence et des permissions](../screenshots/arborescence-et-permissions-partages.png)
 
 ## 3. Attribution des groupes
 
 Le compte `root` reste propriétaire des dossiers. Chaque dossier est associé au groupe de son service.
+
+Commandes utilisées :
 
 ```bash
 chown :direction /srv/partages/direction
@@ -55,6 +57,7 @@ chmod 2770 /srv/partages/informatique
 ```
 
 Cette configuration permet :
+
 - À `root` de conserver tous les droits.
 - Aux membres du groupe associé de lire, modifier et parcourir le dossier.
 - Aux autres utilisateurs de n'avoir aucun accès.
@@ -66,7 +69,7 @@ Un fichier de test `test.txt` a été créé par `dir01` dans le dossier Directi
 
 Le groupe `direction` a été automatiquement attribué au fichier grâce au bit SGID.
 
-Ses permissions ont ensuite été réglées sur `660` :
+Les permissions du fichier ont ensuite été réglées sur `660` :
 
 ```bash
 chmod 660 test.txt
@@ -74,9 +77,13 @@ chmod 660 test.txt
 
 Cela autorise la lecture et l'écriture au propriétaire et au groupe, sans accès pour les autres utilisateurs.
 
-[Voir la capture de création du fichier et de vérification du groupe](../screenshots/test-acces-direction.png)
+**Test d'accès au dossier Direction :**
+
+[Voir la capture du test d'accès](../screenshots/test-acces-direction.png)
 
 Un test avec `compta01` a également confirmé que ce compte ne pouvait pas accéder au dossier Direction.
+
+**Test de refus d'accès :**
 
 [Voir la capture du refus d'accès](../screenshots/test-refus-acces.png)
 
